@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduBus AI - Student Dashboard</title>
+
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+body{
+margin:0;
+padding:0;
+background:#eef4ff;
+font-family:Poppins,sans-serif;
+}
+
+.dashboard{
+display:flex;
+justify-content:center;
+padding:20px;
+}
+
+.mobile{
+width:430px;
+background:#fff;
+border-radius:30px;
+overflow:hidden;
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+.header{
+background:linear-gradient(135deg,#2563EB,#00C853);
+padding:25px;
+color:#fff;
+}
+
+.header h2{
+margin:0;
+}
+
+.bus-card{
+background:#fff;
+margin:15px;
+padding:15px;
+border-radius:18px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.progress-card{
+margin:15px;
+padding:20px;
+border-radius:20px;
+background:linear-gradient(135deg,#2563EB,#00C853);
+color:#fff;
+}
+
+.progress{
+width:100%;
+height:10px;
+background:#ddd;
+border-radius:30px;
+margin-top:10px;
+overflow:hidden;
+}
+
+.progress-fill{
+height:100%;
+width:82%;
+background:#FFD700;
+}
+
+.section-title{
+margin:20px 15px 10px;
+font-size:20px;
+font-weight:bold;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+padding:15px;
+}
+
+.box{
+background:#fff;
+padding:20px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.box:hover{
+transform:translateY(-5px);
+background:#2563EB;
+color:white;
+}
+
+.box i{
+font-size:35px;
+margin-bottom:10px;
+color:#2563EB;
+}
+
+.box:hover i{
+color:white;
+}
+
+.box a{
+text-decoration:none;
+color:inherit;
+}
+
+.bottom-nav{
+display:flex;
+justify-content:space-around;
+background:#2563EB;
+padding:15px;
+color:white;
+position:sticky;
+bottom:0;
+}
+
+.bottom-nav div{
+text-align:center;
+}
+
+.ai-float{
+position:fixed;
+bottom:30px;
+right:30px;
+width:65px;
+height:65px;
+border-radius:50%;
+background:#00C853;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:28px;
+box-shadow:0 10px 20px rgba(0,0,0,.3);
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="mobile">
+
+<div class="header">
+
+<h2>👋 Welcome, Riya</h2>
+
+<p>Learn. Track. Grow. Anywhere.</p>
+
+</div>
+
+<div class="bus-card">
+
+<h3>🚌 EduBus Arrival</h3>
+
+<p>Arriving in <b>15 Minutes</b></p>
+
+</div>
+
+<div class="progress-card">
+
+<h3>Your Progress</h3>
+
+<h1>82%</h1>
+
+<div class="progress">
+
+<div class="progress-fill"></div>
+
+</div>
+
+<p>AI Recommendation :
+<b>Complete Fractions Module</b></p>
+
+</div>
+
+<h3 class="section-title">Student Features</h3>
+
+<div class="grid">
+
+<a href="passport.html">
+<div class="box">
+<i class="fa-solid fa-id-card"></i>
+<h4>AI Passport</h4>
+</div>
+</a>
+
+<a href="learning.html">
+<div class="box">
+<i class="fa-solid fa-road"></i>
+<h4>Learning Path</h4>
+</div>
+</a>
+
+<a href="offline.html">
+<div class="box">
+<i class="fa-solid fa-wifi-slash"></i>
+<h4>Offline Learning</h4>
+</div>
+</a>
+
+<a href="quiz.html">
+<div class="box">
+<i class="fa-solid fa-circle-question"></i>
+<h4>AI Quiz</h4>
+</div>
+</a>
+
+<a href="library.html">
+<div class="box">
+<i class="fa-solid fa-book"></i>
+<h4>Library</h4>
+</div>
+</a>
+
+<a href="tracking.html">
+<div class="box">
+<i class="fa-solid fa-location-dot"></i>
+<h4>Bus Tracking</h4>
+</div>
+</a><a href="rewards.html">
+<div class="box">
+<i class="fa-solid fa-trophy"></i>
+<h4>Rewards</h4>
+</div>
+</a>
+
+<a href="scholarship.html">
+<div class="box">
+<i class="fa-solid fa-graduation-cap"></i>
+<h4>Scholarship</h4>
+</div>
+</a>
+
+<a href="passport.html">
+<div class="box">
+<i class="fa-solid fa-robot"></i>
+<h4>EduTwin AI</h4>
+</div>
+</a>
+
+<a href="profile.html">
+<div class="box">
+<i class="fa-solid fa-user"></i>
+<h4>Profile</h4>
+</div>
+</a>
+
+<a href="settings.html">
+<div class="box">
+<i class="fa-solid fa-gear"></i>
+<h4>Settings</h4>
+</div>
+</a>
+
+<a href="notification.html">
+<div class="box">
+<i class="fa-solid fa-bell"></i>
+<h4>Notifications</h4>
+</div>
+</a>
+
+</div>
+
+<div style="margin:15px;padding:18px;background:linear-gradient(135deg,#7C3AED,#2563EB);color:white;border-radius:20px;">
+
+<h3>🧠 EduTwin AI</h3>
+
+<p>
+Hello Riya 👋<br><br>
+
+✔ Your learning speed is Excellent.<br>
+✔ Mathematics needs more practice.<br>
+✔ Scholarship eligibility : <b>95%</b><br>
+✔ Recommended Career : <b>Software Engineer</b>
+</p>
+
+<button class="btn">
+Start AI Learning
+</button>
+
+</div>
+
+<div class="bottom-nav">
+
+<div>
+🏠<br>
+Home
+</div>
+
+<div>
+📚<br>
+Learn
+</div>
+
+<div>
+🤖<br>
+AI
+</div>
+
+<div>
+👤<br>
+Profile
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="ai-float">
+🤖
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Settings</title>
+
+<link rel="stylesheet" href="../../css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="dashboard">
+
+<div class="mobile">
+
+<!-- Header -->
+
+<div class="header">
+
+<h2>⚙️ Admin Settings</h2>
+
+<p>Manage System & Account Settings</p>
+
+</div>
+
+<!-- Account Settings -->
+
+<div class="passport-card">
+
+<h3>👤 Account Settings</h3>
+
+<div class="setting-card">
+<span>✏️ Edit Profile</span>
+<button class="btn" onclick="editProfile()">Edit</button>
+</div>
+
+<div class="setting-card">
+<span>🔒 Change Password</span>
+<button class="btn" onclick="changePassword()">Change</button>
+</div>
+
+<div class="setting-card">
+<span>📧 Update Email</span>
+<button class="btn" onclick="updateEmail()">Update</button>
+</div>
+
+</div>
+
+<!-- Application Settings -->
+
+<div class="passport-card">
+
+<h3>📱 Application Settings</h3>
+
+<div class="setting-card">
+<span>🌙 Dark Mode</span>
+<input type="checkbox">
+</div>
+
+<div class="setting-card">
+<span>🔔 Notifications</span>
+<input type="checkbox" checked>
+</div>
+
+<div class="setting-card">
+<span>📍 GPS Tracking</span>
+<input type="checkbox" checked>
+</div>
+
+<div class="setting-card">
+<span>📹 CCTV Monitoring</span>
+<input type="checkbox" checked>
+</div>
+
+<div class="setting-card">
+<span>🤖 AI Monitoring</span>
+<input type="checkbox" checked>
+</div>
+
+<div class="setting-card">
+<span>🌐 Language</span>
+
+<select style="padding:8px;border-radius:8px;">
+
+<option>English</option>
+<option>Hindi</option>
+
+</select>
+
+</div>
+
+</div>
+
+<!-- Security -->
+
+<div class="passport-card">
+
+<h3>🛡️ Security Settings</h3>
+
+<div class="passport-item">🔐 Two-Factor Authentication</div>
+
+<div class="passport-item">👥 Manage Admin Access</div>
+
+<div class="passport-item">📜 Activity Logs</div>
+
+<div class="passport-item">🔒 Privacy Policy</div>
+
+<div class="passport-item">📄 Terms & Conditions</div>
+
+</div>
+
+<!-- AI Settings -->
+
+<div class="ai-card">
+
+<h3>🤖 AI Smart System</h3>
+
+<p>
+
+✅ AI Bus Monitoring Enabled.<br><br>
+
+✅ AI Face Attendance Enabled.<br><br>
+
+✅ AI CCTV Detection Enabled.<br><br>
+
+✅ AI Route Optimization Enabled.<br><br>
+
+✅ AI Notifications Enabled.
+
+</p>
+
+</div>
+
+<!-- Backup -->
+
+<div class="passport-card">
+
+<h3>💾 System Backup</h3>
+
+<div class="passport-item">☁️ Cloud Backup : Active</div>
+
+<div class="passport-item">🗄️ Database Status : Healthy</div>
+
+<div class="passport-item">📅 Last Backup : Today 02:15 AM</div>
+
+</div>
+
+<!-- Buttons -->
+
+<button class="btn" onclick="backupSystem()">
+
+💾 Backup Now
+
+</button>
+
+<button class="btn" onclick="logout()">
+
+🚪 Logout
+
+</button>
+
+<!-- Bottom Navigation -->
+
+<div class="bottom-nav">
+
+<div>
+<a href="home.html">
+🏠<br>Home
+</a>
+</div>
+
+<div>
+<a href="analytics.html">
+📊<br>Analytics
+</a>
+</div>
+
+<div>
+<a href="users.html">
+👥<br>Users
+</a>
+</div>
+
+<div>
+<a href="profile.html">
+👤<br>Profile
+</a>
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function editProfile(){
+alert("✏️ Edit Profile feature will be available after database integration.");
+}
+
+function changePassword(){
+alert("🔒 Password Change feature coming soon.");
+}
+
+function updateEmail(){
+alert("📧 Email Update feature coming soon.");
+}
+
+function backupSystem(){
+alert("💾 System Backup Started Successfully.");
+}
+
+function logout(){
+alert("👋 Logged Out Successfully.");
+window.location.href="../../login.html";
+}
+
+</script>
+
+</body>
+
+</html>

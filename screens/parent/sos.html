@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Emergency SOS</title>
+
+<link rel="stylesheet" href="../../css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+.sos-btn{
+width:180px;
+height:180px;
+border-radius:50%;
+border:none;
+background:#ff1744;
+color:white;
+font-size:34px;
+font-weight:bold;
+margin:30px auto;
+display:flex;
+justify-content:center;
+align-items:center;
+cursor:pointer;
+box-shadow:0 0 35px rgba(255,0,0,.5);
+animation:pulse 1.5s infinite;
+}
+
+.sos-btn:hover{
+transform:scale(1.08);
+}
+
+.emergency-card{
+background:white;
+padding:18px;
+margin:15px 20px;
+border-radius:18px;
+box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+.emergency-card h3{
+color:#2563EB;
+margin-bottom:10px;
+}
+
+.call-btn{
+display:block;
+width:100%;
+padding:14px;
+margin-top:12px;
+border:none;
+border-radius:40px;
+background:#2563EB;
+color:white;
+font-size:17px;
+cursor:pointer;
+}
+
+.call-btn:hover{
+background:#00C853;
+}
+
+.location-box{
+background:#dbeafe;
+padding:20px;
+margin:20px;
+border-radius:20px;
+text-align:center;
+font-size:18px;
+font-weight:600;
+}
+
+</style>
+
+</head>
+
+<body class="dashboard">
+
+<div class="mobile">
+
+<!-- Header -->
+
+<div class="header">
+
+<h2>🆘 Emergency SOS</h2>
+
+<p>One Tap Emergency Alert System</p>
+
+</div>
+
+<!-- SOS Button -->
+
+<button class="sos-btn" onclick="sendSOS()">
+
+SOS
+
+</button>
+
+<!-- Current Location -->
+
+<div class="location-box">
+
+📍 Live Location
+
+<br><br>
+
+Rampur Village, Bihar
+
+</div>
+
+<!-- Emergency Contacts -->
+
+<div class="emergency-card">
+
+<h3>👨‍👩‍👧 Emergency Contacts</h3>
+
+<p>👩 Mother : +91 9876543210</p>
+
+<p>👨 Father : +91 9123456780</p>
+
+<p>🏫 School : +91 9000000000</p>
+
+</div>
+
+<!-- Emergency Services -->
+
+<div class="emergency-card">
+
+<h3>🚨 Emergency Services</h3>
+
+<button class="call-btn">
+🚓 Call Police
+</button>
+
+<button class="call-btn">
+🚑 Call Ambulance
+</button>
+
+<button class="call-btn">
+🚒 Fire Brigade
+</button>
+
+</div>
+
+<!-- AI Emergency -->
+
+<div class="ai-card">
+
+<h3>🤖 AI Emergency Support</h3>
+
+<p>
+
+When SOS is activated:
+
+</p>
+
+<ul style="margin-top:10px;padding-left:20px;line-height:28px;">
+
+<li>📍 Live Location Shared</li>
+
+<li>📲 Parents Notified</li>
+
+<li>🏫 School Alert Sent</li>
+
+<li>🚓 Police Alert</li>
+
+<li>🚌 Bus Driver Notification</li>
+
+</ul>
+
+</div>
+
+<!-- Bottom Navigation -->
+
+<div class="bottom-nav">
+
+<div>
+
+<a href="home.html">
+
+🏠<br>Home
+
+</a>
+
+</div>
+
+<div>
+
+<a href="tracking.html">
+
+🚌<br>Tracking
+
+</a>
+
+</div>
+
+<div>
+
+<a href="notification.html">
+
+🔔<br>Alerts
+
+</a>
+
+</div>
+
+<div>
+
+<a href="profile.html">
+
+👤<br>Profile
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function sendSOS(){
+
+alert("🚨 SOS Activated!\n\nLive Location Sent Successfully.\nParents, School and Emergency Services have been notified.");
+
+}
+
+</script>
+
+</body>
+
+</html>

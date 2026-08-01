@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Teacher Assignment</title>
+
+<link rel="stylesheet" href="../../css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="dashboard">
+
+<div class="mobile">
+
+<!-- Header -->
+
+<div class="header">
+
+<h2>📝 Assignment Management</h2>
+
+<p>Create, Upload and Manage Student Assignments</p>
+
+</div>
+
+<!-- Upload Assignment -->
+
+<div class="passport-card">
+
+<h3>➕ Create New Assignment</h3>
+
+<input type="text" placeholder="Assignment Title"
+style="width:100%;padding:15px;margin:10px 0;border-radius:12px;border:1px solid #ccc;">
+
+<input type="text" placeholder="Subject"
+style="width:100%;padding:15px;margin:10px 0;border-radius:12px;border:1px solid #ccc;">
+
+<textarea placeholder="Assignment Description"
+style="width:100%;height:120px;padding:15px;margin:10px 0;border-radius:12px;border:1px solid #ccc;"></textarea>
+
+<input type="date"
+style="width:100%;padding:15px;margin:10px 0;border-radius:12px;border:1px solid #ccc;">
+
+<button class="btn" onclick="uploadAssignment()">
+
+📤 Upload Assignment
+
+</button>
+
+</div>
+
+<!-- Assignment List -->
+
+<div class="passport-card">
+
+<h3>📚 Uploaded Assignments</h3>
+
+<table>
+
+<tr>
+
+<th>Subject</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>Mathematics</td>
+
+<td>✅ Active</td>
+
+</tr>
+
+<tr>
+
+<td>Science</td>
+
+<td>✅ Active</td>
+
+</tr>
+
+<tr>
+
+<td>English</td>
+
+<td>⏳ Pending</td>
+
+</tr>
+
+<tr>
+
+<td>Coding Basics</td>
+
+<td>✅ Active</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<!-- AI Suggestion -->
+
+<div class="ai-card">
+
+<h3>🤖 AI Assignment Assistant</h3>
+
+<p>
+
+• Suggests questions based on syllabus.<br><br>
+
+• Creates difficulty levels automatically.<br><br>
+
+• Generates MCQs and Coding Problems.<br><br>
+
+• Recommends personalized homework.
+
+</p>
+
+</div>
+
+<!-- Quick Actions -->
+
+<div class="passport-card">
+
+<h3>⚡ Quick Actions</h3>
+
+<div class="passport-item">📄 View All Assignments</div>
+
+<div class="passport-item">📥 Check Student Submission</div>
+
+<div class="passport-item">⭐ Grade Assignments</div>
+
+<div class="passport-item">📊 Assignment Report</div>
+
+</div>
+
+<!-- Bottom Navigation -->
+
+<div class="bottom-nav">
+
+<div>
+
+<a href="home.html">
+
+🏠<br>Home
+
+</a>
+
+</div>
+
+<div>
+
+<a href="attendance.html">
+
+😊<br>Attendance
+
+</a>
+
+</div>
+
+<div>
+
+<a href="analytics.html">
+
+📊<br>Analytics
+
+</a>
+
+</div>
+
+<div>
+
+<a href="profile.html">
+
+👤<br>Profile
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function uploadAssignment(){
+
+alert("✅ Assignment Uploaded Successfully!");
+
+}
+
+</script>
+
+</body>
+
+</html>

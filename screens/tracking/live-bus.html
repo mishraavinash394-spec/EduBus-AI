@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduBus Live Tracking</title>
+
+<link rel="stylesheet" href="../../css/style.css">
+
+<style>
+
+.map{
+
+height:250px;
+background:linear-gradient(135deg,#dbeafe,#bfdbfe);
+border-radius:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:90px;
+margin-top:20px;
+animation:move 2s infinite;
+
+}
+
+.info{
+
+background:white;
+padding:15px;
+margin-top:15px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+.btn-row{
+
+display:flex;
+gap:10px;
+margin-top:20px;
+
+}
+
+.track-btn{
+
+flex:1;
+padding:15px;
+border:none;
+border-radius:12px;
+background:#2563EB;
+color:white;
+font-size:16px;
+cursor:pointer;
+
+}
+
+.sos{
+
+background:#ef4444;
+
+}
+
+@keyframes move{
+
+0%{transform:translateX(0);}
+50%{transform:translateX(8px);}
+100%{transform:translateX(0);}
+
+}
+
+</style>
+
+</head>
+
+<body class="dashboard">
+
+<div class="mobile">
+
+<div class="header">
+
+<h2>🚌 Live Bus Tracking</h2>
+
+<p>Track your EduBus in real time</p>
+
+</div>
+
+<div class="map">
+
+🚌
+
+</div>
+
+<div class="info">
+
+<h3>📍 Current Location</h3>
+
+<p>Near Ranchi Smart City</p>
+
+</div>
+
+<div class="info">
+
+<h3>⏰ Arrival Time</h3>
+
+<p><b>15 Minutes</b></p>
+
+</div>
+
+<div class="info">
+
+<h3>👨 Driver</h3>
+
+<p>Rajesh Kumar</p>
+
+<p>📞 +91 9876543210</p>
+
+</div>
+
+<div class="info">
+
+<h3>🚏 Next Stop</h3>
+
+<p>Upper Bazar Village</p>
+
+</div>
+
+<div class="info">
+
+<h3>🛣 Route</h3>
+
+<p>Ranchi → Upper Bazar → Education Camp</p>
+
+</div>
+
+<div class="btn-row">
+
+<button class="track-btn">
+📞 Call Driver
+</button>
+
+<button class="track-btn sos">
+🚨 SOS
+</button>
+
+</div>
+
+</div>
+
+</body>
+</html>

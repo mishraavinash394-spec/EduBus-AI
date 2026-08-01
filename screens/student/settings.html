@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Settings</title>
+
+<link rel="stylesheet" href="../../css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="dashboard">
+
+<div class="mobile">
+
+<!-- Header -->
+
+<div class="header">
+
+<h2>⚙️ Student Settings</h2>
+
+<p>Manage Your Account & App Preferences</p>
+
+</div>
+
+<!-- Account Settings -->
+
+<div class="passport-card">
+
+<h3>👤 Account Settings</h3>
+
+<div class="setting-card">
+<span>✏️ Edit Profile</span>
+<button class="btn" onclick="editProfile()">Edit</button>
+</div>
+
+<div class="setting-card">
+<span>🔒 Change Password</span>
+<button class="btn" onclick="changePassword()">Change</button>
+</div>
+
+<div class="setting-card">
+<span>📧 Update Email</span>
+<button class="btn" onclick="updateEmail()">Update</button>
+</div>
+
+<div class="setting-card">
+<span>📱 Update Mobile Number</span>
+<button class="btn" onclick="updatePhone()">Update</button>
+</div>
+
+</div>
+
+<!-- Learning Preferences -->
+
+<div class="passport-card">
+
+<h3>📚 Learning Preferences</h3>
+
+<div class="setting-card">
+<span>🤖 AI Learning Assistant</span>
+<input type="checkbox" checked>
+</div>
+
+<div class="setting-card">
+<span>🔔 Study Reminders</span>
+<input type="checkbox" checked>
+</div>
+
+<div class="setting-card">
+<span>📥 Offline Learning</span>
+<input type="checkbox" checked>
+</div>
+
+<div class="setting-card">
+<span>🌙 Dark Mode</span>
+<input type="checkbox">
+</div>
+
+<div class="setting-card">
+<span>🌐 Language</span>
+
+<select style="padding:8px;border-radius:10px;">
+
+<option>English</option>
+<option>Hindi</option>
+
+</select>
+
+</div>
+
+</div>
+
+<!-- Notification Settings -->
+
+<div class="passport-card">
+
+<h3>🔔 Notifications</h3>
+
+<div class="passport-item">📚 Assignment Alerts</div>
+
+<div class="passport-item">📝 Quiz Notifications</div>
+
+<div class="passport-item">🎓 Scholarship Updates</div>
+
+<div class="passport-item">🚌 Bus Arrival Alerts</div>
+
+<div class="passport-item">🏆 Reward Notifications</div>
+
+</div>
+
+<!-- Privacy -->
+
+<div class="passport-card">
+
+<h3>🔐 Privacy & Security</h3>
+
+<div class="passport-item">🔒 Two-Factor Authentication</div>
+
+<div class="passport-item">📍 Location Permission</div>
+
+<div class="passport-item">😊 Face Recognition Permission</div>
+
+<div class="passport-item">📜 Privacy Policy</div>
+
+<div class="passport-item">📄 Terms & Conditions</div>
+
+</div>
+
+<!-- AI Assistant -->
+
+<div class="ai-card">
+
+<h3>🤖 AI Smart Settings</h3>
+
+<p>
+
+✅ Personalized Learning Enabled.<br><br>
+
+📊 Progress Tracking Enabled.<br><br>
+
+🎯 Smart Recommendations Enabled.<br><br>
+
+🏆 Rewards Notification Enabled.<br><br>
+
+🚌 Live Bus Alerts Enabled.
+
+</p>
+
+</div>
+
+<!-- Storage -->
+
+<div class="passport-card">
+
+<h3>💾 Storage</h3>
+
+<div class="passport-item">📱 App Size : 145 MB</div>
+
+<div class="passport-item">📥 Offline Data : 2.4 GB</div>
+
+<div class="passport-item">🧹 Clear Cache</div>
+
+<div class="passport-item">☁️ Backup Learning Data</div>
+
+</div>
+
+<!-- Buttons -->
+
+<button class="btn" onclick="saveSettings()">
+
+💾 Save Settings
+
+</button>
+
+<button class="btn" onclick="logout()">
+
+🚪 Logout
+
+</button>
+
+<!-- Bottom Navigation -->
+
+<div class="bottom-nav">
+
+<div>
+
+<a href="home.html">
+
+🏠<br>Home
+
+</a>
+
+</div>
+
+<div>
+
+<a href="learning.html">
+
+📚<br>Learning
+
+</a>
+
+</div>
+
+<div>
+
+<a href="tracking.html">
+
+🚌<br>Tracking
+
+</a>
+
+</div>
+
+<div>
+
+<a href="profile.html">
+
+👤<br>Profile
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function editProfile(){
+
+alert("✏️ Edit Profile feature will be available after database integration.");
+
+}
+
+function changePassword(){
+
+alert("🔒 Change Password feature coming soon.");
+
+}
+
+function updateEmail(){
+
+alert("📧 Update Email feature coming soon.");
+
+}
+
+function updatePhone(){
+
+alert("📱 Update Mobile Number feature coming soon.");
+
+}
+
+function saveSettings(){
+
+alert("✅ Settings Saved Successfully!");
+
+}
+
+function logout(){
+
+alert("👋 Logged Out Successfully!");
+
+window.location.href="../../login.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

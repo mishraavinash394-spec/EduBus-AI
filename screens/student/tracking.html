@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Live Bus Tracking</title>
+
+<link rel="stylesheet" href="../../css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="dashboard">
+
+<div class="mobile">
+
+<!-- Header -->
+
+<div class="header">
+
+<h2>🚌 Live Bus Tracking</h2>
+
+<p>Track Your School Bus in Real Time</p>
+
+</div>
+
+<!-- Live Status -->
+
+<div class="progress-card">
+
+<h3>Bus Status</h3>
+
+<h1>On Route</h1>
+
+<div class="progress">
+
+<div class="progress-fill" style="width:85%;"></div>
+
+</div>
+
+<p>Estimated Arrival : 08 Minutes</p>
+
+</div>
+
+<!-- Live Map -->
+
+<div class="passport-card">
+
+<h3>📍 Live GPS Map</h3>
+
+<div class="map-card">
+
+🗺️ GOOGLE MAP WILL APPEAR HERE
+
+</div>
+
+</div>
+
+<!-- Bus Information -->
+
+<div class="passport-card">
+
+<h3>🚌 Bus Details</h3>
+
+<div class="passport-item">
+🚌 Bus Number : <b>EduBus-07</b>
+</div>
+
+<div class="passport-item">
+👨 Driver : <b>Rakesh Kumar</b>
+</div>
+
+<div class="passport-item">
+📱 Driver Contact : <b>+91 9876543210</b>
+</div>
+
+<div class="passport-item">
+🛣 Route : <b>Rampur → College</b>
+</div>
+
+<div class="passport-item">
+📍 Current Location : <b>Sector 12</b>
+</div>
+
+<div class="passport-item">
+⏰ Expected Arrival : <b>08:20 AM</b>
+</div>
+
+</div>
+
+<!-- Route Stops -->
+
+<div class="passport-card">
+
+<h3>📌 Route Stops</h3>
+
+<div class="passport-item">✅ Rampur</div>
+
+<div class="passport-item">✅ Bus Stand</div>
+
+<div class="passport-item">🟢 Sector 12 (Current)</div>
+
+<div class="passport-item">⏳ Main Market</div>
+
+<div class="passport-item">⏳ Smart City College</div>
+
+</div>
+
+<!-- AI Assistant -->
+
+<div class="ai-card">
+
+<h3>🤖 AI Travel Assistant</h3>
+
+<p>
+
+🚌 Bus is moving normally.<br><br>
+
+📍 Live GPS is active.<br><br>
+
+🚦Traffic is light on your route.<br><br>
+
+⏱ Estimated delay: 0 Minutes.<br><br>
+
+✅ You will reach on time.
+
+</p>
+
+</div>
+
+<!-- Emergency -->
+
+<div class="passport-card">
+
+<h3>🚨 Emergency</h3>
+
+<div class="passport-item">
+📞 School Transport Office
+</div>
+
+<div class="passport-item">
+🚔 Police Helpline : 112
+</div>
+
+<div class="passport-item">
+🚑 Ambulance : 108
+</div>
+
+</div>
+
+<!-- Buttons -->
+
+<button class="btn" onclick="refreshLocation()">
+
+📍 Refresh Location
+
+</button>
+
+<button class="btn" onclick="callDriver()">
+
+📞 Call Driver
+
+</button>
+
+<!-- Bottom Navigation -->
+
+<div class="bottom-nav">
+
+<div>
+
+<a href="home.html">
+
+🏠<br>Home
+
+</a>
+
+</div>
+
+<div>
+
+<a href="learning.html">
+
+📚<br>Learning
+
+</a>
+
+</div>
+
+<div>
+
+<a href="passport.html">
+
+🪪<br>Passport
+
+</a>
+
+</div>
+
+<div>
+
+<a href="profile.html">
+
+👤<br>Profile
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function refreshLocation(){
+
+alert("📍 Live Location Updated Successfully!");
+
+}
+
+function callDriver(){
+
+alert("📞 Calling Driver...");
+
+}
+
+</script>
+
+</body>
+
+</html>
