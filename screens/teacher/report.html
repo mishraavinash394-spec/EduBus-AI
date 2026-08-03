@@ -22,17 +22,17 @@
 
 <div class="header">
 
-<h2>📄 Reports</h2>
+<h2>📊 Reports</h2>
 
-<p>Student Performance & School Reports</p>
+<p>Student Performance Reports</p>
 
 </div>
 
-<!-- Overall Report -->
+<!-- Overall Performance -->
 
 <div class="progress-card">
 
-<h3>Overall Class Report</h3>
+<h3>Overall Class Performance</h3>
 
 <h1>91%</h1>
 
@@ -42,77 +42,65 @@
 
 </div>
 
-<p>Excellent Class Performance</p>
+<p>Excellent Class Performance 🎉</p>
 
 </div>
 
-<!-- Report Summary -->
+<!-- Student Reports -->
 
 <div class="passport-card">
 
-<h3>📊 Report Summary</h3>
+<h3>👨‍🎓 Student Reports</h3>
 
 <div class="passport-item">
-👨‍🎓 Total Students : <b>50</b>
-</div>
-
-<div class="passport-item">
-😊 Average Attendance : <b>96%</b>
+👩 Jyoti Kumari
+<span style="float:right;color:green;">91%</span>
 </div>
 
 <div class="passport-item">
-📝 Assignment Completion : <b>93%</b>
+👨 Rahul Kumar
+<span style="float:right;color:green;">88%</span>
 </div>
 
 <div class="passport-item">
-📚 Average Marks : <b>88%</b>
+👩 Priya Singh
+<span style="float:right;color:orange;">79%</span>
 </div>
 
 <div class="passport-item">
-🏆 Top Performer : <b>Riya Kumari</b>
+👨 Aman Verma
+<span style="float:right;color:green;">94%</span>
+</div>
+
+<div class="passport-item">
+👩 Neha Sharma
+<span style="float:right;color:green;">90%</span>
+</div>
+
+<div class="passport-item">
+👨 Ravi Patel
+<span style="float:right;color:red;">68%</span>
 </div>
 
 </div>
 
-<!-- Subject Report -->
+<!-- Attendance -->
 
 <div class="passport-card">
 
-<h3>📚 Subject Wise Report</h3>
+<h3>📅 Attendance Summary</h3>
 
-<table>
+<div class="passport-item">
+✅ Present : 28 Students
+</div>
 
-<tr>
-<th>Subject</th>
-<th>Average</th>
-</tr>
+<div class="passport-item">
+❌ Absent : 2 Students
+</div>
 
-<tr>
-<td>Mathematics</td>
-<td>92%</td>
-</tr>
-
-<tr>
-<td>Science</td>
-<td>90%</td>
-</tr>
-
-<tr>
-<td>English</td>
-<td>89%</td>
-</tr>
-
-<tr>
-<td>Computer</td>
-<td>96%</td>
-</tr>
-
-<tr>
-<td>Social Science</td>
-<td>87%</td>
-</tr>
-
-</table>
+<div class="passport-item">
+📊 Attendance : 93%
+</div>
 
 </div>
 
@@ -120,48 +108,50 @@
 
 <div class="ai-card">
 
-<h3>🤖 AI Report Analysis</h3>
+<h3>🤖 AI Performance Analysis</h3>
 
 <p>
 
-✅ Overall performance improved by 7%.<br><br>
+📚 Overall class performance is improving.<br><br>
 
-📈 Attendance is higher than last month.<br><br>
+🏆 Four students scored above 90%.<br><br>
 
-🏆 Computer subject has the highest score.<br><br>
+📖 Two students need additional support.<br><br>
 
-⚠ Science needs additional practice sessions.<br><br>
-
-📚 AI recommends extra revision for 5 students.
+🎯 Weekly revision is recommended.
 
 </p>
 
 </div>
 
-<!-- Download Options -->
+<!-- Monthly Report -->
 
 <div class="passport-card">
 
-<h3>📥 Download Reports</h3>
+<h3>📈 Monthly Report</h3>
 
-<div class="passport-item">📄 Student Report Card (PDF)</div>
+<div class="passport-item">📊 Average Score : 89%</div>
 
-<div class="passport-item">📊 Attendance Report</div>
+<div class="passport-item">🏆 Top Performer : Aman Verma</div>
 
-<div class="passport-item">📝 Assignment Report</div>
+<div class="passport-item">⭐ Best Attendance : Jyoti Kumari</div>
 
-<div class="passport-item">📈 Monthly Performance Report</div>
+<div class="passport-item">📚 Assignments Completed : 98%</div>
 
 </div>
 
 <!-- Buttons -->
 
 <button class="btn" onclick="downloadReport()">
-📥 Download Complete Report
+
+📄 Download Report
+
 </button>
 
 <button class="btn" onclick="shareReport()">
-📤 Share With Parents
+
+📤 Share Report
+
 </button>
 
 <!-- Bottom Navigation -->
@@ -169,27 +159,43 @@
 <div class="bottom-nav">
 
 <div>
+
 <a href="home.html">
+
 🏠<br>Home
+
 </a>
+
 </div>
 
 <div>
+
 <a href="attendance.html">
-😊<br>Attendance
+
+📅<br>Attendance
+
 </a>
+
 </div>
 
 <div>
-<a href="analytics.html">
-📊<br>Analytics
+
+<a href="student-list.html">
+
+👨‍🎓<br>Students
+
 </a>
+
 </div>
 
 <div>
+
 <a href="profile.html">
+
 👤<br>Profile
+
 </a>
+
 </div>
 
 </div>
@@ -199,11 +205,15 @@
 <script>
 
 function downloadReport(){
-alert("📥 Report Download Started");
+
+alert("📄 Report Download Started!");
+
 }
 
 function shareReport(){
-alert("📤 Report Shared Successfully");
+
+alert("📤 Report Shared Successfully!");
+
 }
 
 </script>

@@ -2,10 +2,8 @@
 <html lang="en">
 
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Student List</title>
 
 <link rel="stylesheet" href="../../css/style.css">
@@ -21,222 +19,155 @@
 <!-- Header -->
 
 <div class="header">
-
 <h2>👨‍🎓 Student List</h2>
-
-<p>Manage All Students</p>
-
+<p>Manage Students & Attendance</p>
 </div>
 
 <!-- Search -->
 
 <div class="passport-card">
 
-<input
-type="text"
-placeholder="🔍 Search Student..."
-style="width:100%;padding:15px;border-radius:12px;border:1px solid #ddd;font-size:16px;">
+<h3>🔍 Search Student</h3>
+
+<input type="text"
+placeholder="Enter Student Name"
+style="width:100%;padding:12px;border-radius:10px;border:1px solid #ddd;">
 
 </div>
 
-<!-- Student Table -->
+<!-- Students -->
 
 <div class="passport-card">
 
-<h3>📋 Registered Students</h3>
+<h3>📚 Students</h3>
 
-<table>
+<div class="passport-item">
+👩 Jyoti Kumari
+<span style="float:right;color:green;">Present</span>
+</div>
 
-<tr>
+<div class="passport-item">
+👨 Rahul Kumar
+<span style="float:right;color:green;">Present</span>
+</div>
 
-<th>Roll</th>
+<div class="passport-item">
+👩 Priya Singh
+<span style="float:right;color:red;">Absent</span>
+</div>
 
-<th>Name</th>
+<div class="passport-item">
+👨 Aman Verma
+<span style="float:right;color:green;">Present</span>
+</div>
 
-<th>Status</th>
+<div class="passport-item">
+👩 Neha Sharma
+<span style="float:right;color:green;">Present</span>
+</div>
 
-</tr>
-
-<tr>
-
-<td>101</td>
-
-<td>Riya Kumari</td>
-
-<td>🟢 Active</td>
-
-</tr>
-
-<tr>
-
-<td>102</td>
-
-<td>Aman Kumar</td>
-
-<td>🟢 Active</td>
-
-</tr>
-
-<tr>
-
-<td>103</td>
-
-<td>Rahul Singh</td>
-
-<td>🔴 Absent</td>
-
-</tr>
-
-<tr>
-
-<td>104</td>
-
-<td>Priya Sharma</td>
-
-<td>🟢 Active</td>
-
-</tr>
-
-<tr>
-
-<td>105</td>
-
-<td>Neha Kumari</td>
-
-<td>🟢 Active</td>
-
-</tr>
-
-<tr>
-
-<td>106</td>
-
-<td>Rohit Kumar</td>
-
-<td>🟢 Active</td>
-
-</tr>
-
-<tr>
-
-<td>107</td>
-
-<td>Muskan Kumari</td>
-
-<td>🟢 Active</td>
-
-</tr>
-
-<tr>
-
-<td>108</td>
-
-<td>Sachin Kumar</td>
-
-<td>🔴 Absent</td>
-
-</tr>
-
-</table>
+<div class="passport-item">
+👨 Ravi Patel
+<span style="float:right;color:red;">Absent</span>
+</div>
 
 </div>
 
-<!-- Statistics -->
+<!-- Class Summary -->
 
 <div class="progress-card">
 
-<h3>Total Students</h3>
+<h3>Today's Attendance</h3>
 
-<h1>50</h1>
+<h1>28 / 30</h1>
 
-<p>48 Present | 2 Absent</p>
+<div class="progress">
+
+<div class="progress-fill" style="width:93%;"></div>
 
 </div>
 
-<!-- AI Recommendation -->
+<p>Attendance : 93%</p>
+
+</div>
+
+<!-- AI Insights -->
 
 <div class="ai-card">
 
-<h3>🤖 AI Student Insights</h3>
+<h3>🤖 AI Class Insights</h3>
 
 <p>
 
-✅ 96% Attendance Today.<br><br>
+📚 Class Attendance is Excellent.<br><br>
 
-📚 8 Students improved in Mathematics.<br><br>
+⭐ Two students need attention.<br><br>
 
-⚠ 2 Students need additional support.<br><br>
+🎯 Overall class performance is improving.<br><br>
 
-🏆 Top Performer: Riya Kumari
+🏆 Recommended weekly revision quiz.
 
 </p>
 
 </div>
 
-<!-- Quick Actions -->
+<!-- Buttons -->
 
-<div class="passport-card">
+<button class="btn" onclick="takeAttendance()">
+✅ Take Attendance
+</button>
 
-<h3>⚡ Quick Actions</h3>
-
-<div class="passport-item">➕ Add New Student</div>
-
-<div class="passport-item">✏ Edit Student</div>
-
-<div class="passport-item">📤 Export Student List</div>
-
-<div class="passport-item">📊 View Performance</div>
-
-</div>
+<button class="btn" onclick="downloadList()">
+📄 Download Student List
+</button>
 
 <!-- Bottom Navigation -->
 
 <div class="bottom-nav">
 
 <div>
-
 <a href="home.html">
-
 🏠<br>Home
-
 </a>
-
 </div>
 
 <div>
-
 <a href="attendance.html">
-
-😊<br>Attendance
-
+📅<br>Attendance
 </a>
-
 </div>
 
 <div>
-
-<a href="analytics.html">
-
-📊<br>Analytics
-
+<a href="report.html">
+📊<br>Report
 </a>
-
 </div>
 
 <div>
-
 <a href="profile.html">
-
 👤<br>Profile
-
 </a>
-
 </div>
 
 </div>
 
 </div>
+
+<script>
+
+function takeAttendance(){
+
+alert("✅ Attendance Module Opened!");
+
+}
+
+function downloadList(){
+
+alert("📄 Student List Download Started!");
+
+}
+
+</script>
 
 </body>
-
 </html>
